@@ -1,0 +1,496 @@
+{% csrf_token %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="utf-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <meta name="viewport" content="initial-scale=1, maximum-scale=1">
+   <title>Heart Disease Classification</title>
+   <meta name="keywords" content="">
+   <meta name="description" content="">
+   <meta name="author" content="">
+   <link rel="stylesheet" href="/static/web/css/bootstrap.min.css">
+   <link rel="stylesheet" href="/static/web/css/style.css">
+   <link rel="stylesheet" href="/static/web/css/responsive.css">
+   <link rel="icon" href="/static/web/images/fevicon.png" type="image/gif" />
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="/static/web/css/owl.carousel.min.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css"
+      media="screen">
+   <link rel="stylesheet" href="https://rawgit.com/LeshikJanz/libraries/master/Bootstrap/baguetteBox.min.css">
+
+</head>
+
+<body class="main-layout">
+   <div class="loader_bg">
+      <div class="loader"><img src="/static/web/images/loading.gif" alt="#" /></div>
+   </div>
+   <header class="header-area">
+      <div class="container">
+         <div class="row d_flex">
+            <div class="col-sm-3 logo_sm">
+               <div class="logo">
+                  <a href="/index/"></a>
+               </div>
+            </div>
+            <div class="col-lg-10 offset-lg-1 col-md-12 col-sm-9">
+               <div class="navbar-area">
+                  <nav class="site-navbar">
+                     <ul style="display: flex; justify-content: space-between; width: 100%;">
+                        <div style="display: flex;
+                              flex-grow: 1;
+                              font-weight: 800;
+                              font-size: x-large;">
+                           <li>VitalBeat</li>
+                        </div>
+                        <div style="display: flex;">
+                           <li><a class="active" href="/index/">Home</a></li>
+                           <li><a href="#about">About</a></li>
+                           <li><a href="#gallery">Gallery</a></li>
+                           <li><a href="/">Logout</a></li>
+
+
+                        </div>
+                     </ul>
+                     <button class="nav-toggler">
+                        <span></span>
+                     </button>
+                  </nav>
+               </div>
+            </div>
+
+         </div>
+      </div>
+   </header>
+   <div class="full_bg">
+      <div class="section">
+         <div id="banner1" class="carousel slide slider_main">
+            <ol class="carousel-indicators ">
+               <li data-target="#banner1" data-slide-to="0" class="indicator-li-1">01</li>
+               <li data-target="#banner1" data-slide-to="1" class="">02</li>
+               <li data-target="#banner1" data-slide-to="2" class="active">03</li>
+            </ol>
+            <div class="carousel-inner">
+               <div class="carousel-item active">
+                  <div class="carousel-caption cuplle">
+                     <div class="container">
+                        <div class="row">
+                           <div class="col-md-8">
+                              <div class="photog">
+                                 <h1>Vital beat</h1>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="carousel-item">
+                  <div class="carousel-caption cuplle">
+                     <div class="container">
+                        <div class="row">
+                           <div class="col-md-8">
+                              <div class="photog">
+                                  <h1>Vital beat</h1>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="carousel-item">
+                  <div class="carousel-caption cuplle">
+                     <div class="container">
+                        <div class="row">
+                           <div class="col-md-8">
+                              <div class="photog">
+                                  <h1>Vital beat</h1>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <a class="carousel-control-prev" href="#banner1" role="button" data-slide="prev">
+               <i class="fa fa-angle-left" aria-hidden="true"></i>
+               <span class="sr-only">Previous</span>
+            </a>
+            <a class="carousel-control-next" href="#banner1" role="button" data-slide="next">
+               <i class="fa fa-angle-right" aria-hidden="true"></i>
+               <span class="sr-only">Next</span>
+            </a>
+         </div>
+      </div>
+   </div>
+   <div class="about" id="about">
+      <div class="container_width">
+         <div class="row d_flex">
+            <div class="col-md-7">
+               <div class="titlepage text_align_left" style="text-align: justify;">
+                  <h2>About Us</h2>
+                  <p>Heart disease can be classified into several categories based on how it affects the heart and blood vessels. One major category is myocarditis, which involves inflammation of the heart muscle and can weaken the heart’s ability to pump effectively. Another category includes thrombotic heart conditions, where abnormal blood clot formation increases the risk of heart attacks and strokes. Heart disease also includes the worsening of pre-existing cardiovascular conditions, such as hypertension, coronary artery disease, and heart failure. Additionally, lifestyle factors like reduced physical activity, increased stress, and unhealthy habits can contribute to lifestyle-induced cardiovascular disorders. Many individuals may also experience long-term cardiac complications, which require regular monitoring and ongoing heart health management.</p>
+               </div>
+            </div>
+            <div class="col-md-5">
+               <div class="about_img text_align_center">
+                  <figure style="margin: 0;">
+                     <img src="/static/web/images/about_image1.jpg" alt="#" class="img-fluid"
+                        style="height: 270px; width: 100%; object-fit: cover;border-radius: 10px;" />
+                  </figure>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+
+   <div class="container"
+      style="box-shadow: 3px 0 62px rgb(0 0 0 / 62%); border-radius: 25px; padding: 10px; margin-top: 35px;">
+      <h1 class="header text-black text-center text-decoration-underline mt-5">Heart Disease Prediction :
+         Analysing Heart Attack Mortality Rate and classification</h1>
+      <div class="row justify-content-center">
+         <div class="col-sm-3 form-group">
+            <label class="text-dark fw-bold">Age</label>
+            <input type="text" class="form-control" id="txtAge" placeholder="Enter Your Age">
+         </div>
+         <div class="col-sm-3 form-group">
+            <label class="text-dark fw-bold">Gender</label>
+            <select class="form-control" id="selGender">
+               <option value="">Select</option>
+               <option value="1">Male</option>
+               <option value="0">Female</option>
+            </select>
+         </div>
+         <div class="col-sm-3 form-group">
+            <label class="text-dark fw-bold">Chest Pain Type</label>
+            <select class="form-control" id="selChestPainType">
+               <option value="">Select</option>
+               <option value="1">Typical Angina (Angina Pectoris)</option>
+               <option value="2">Atypical Angina</option>
+               <option value="3">Non-Anginal Chest Pain</option>
+               <option value="4">Asymptomatic</option>
+            </select>
+         </div>
+
+         <div class="col-sm-3 form-group">
+            <label class="text-dark fw-bold">BP</label>
+            <input type="text" class="form-control" id="txtBP" placeholder="Enter Your BP">
+         </div>
+
+         <div class="col-sm-3 form-group">
+            <label class="text-dark fw-bold">Cholesterol</label>
+            <input type="text" class="form-control" id="txtCholesterol" placeholder="Enter Your Cholesterol">
+         </div>
+         <div class="col-sm-3 form-group">
+            <label class="text-dark fw-bold">FBS</label>
+            <select class="form-control" id="selFBS">
+               <option value="">Select</option>
+               <option value="1">FBS > 120</option>
+               <option value="0">FBS < 120</option>
+            </select>
+         </div>
+         <div class="col-sm-3 form-group">
+            <label class="text-dark fw-bold">ECG Results</label>
+            <select class="form-control" id="selECG">
+               <option value="">Select</option>
+               <option value="0">Normal</option>
+               <option value="1">Abnormal Rhythms</option>
+            </select>
+         </div>
+
+         <div class="col-sm-3 form-group">
+            <label class="text-dark fw-bold">Heart Rate</label>
+            <input type="text" class="form-control" id="txtHeartRate" placeholder="Enter Your Heart Rate">
+         </div>
+         <div class="col-sm-3 form-group">
+            <label class="text-dark fw-bold">Exercise Angina</label>
+            <select class="form-control" id="selExercise">
+               <option value="">Select</option>
+               <option value="1">Yes</option>
+               <option value="0">No</option>
+            </select>
+         </div>
+         <div class="col-sm-3 form-group">
+            <label class="text-dark fw-bold">ST Depression</label>
+            <input type="text" class="form-control" id="selSTDepression" placeholder="Enter Your ST Depression">
+         </div>
+         <div class="col-sm-3 form-group">
+            <label class="text-dark fw-bold">Slope of ST</label>
+            <select class="form-control" id="selSlopeST">
+               <option value="">Select</option>
+               <option value="1">Upsloping</option>
+               <option value="2">Horizontal</option>
+               <option value="3">Downsloping</option>
+            </select>
+         </div>
+         <div class="col-sm-3 form-group">
+            <label class="text-dark fw-bold">Number of vessels fluro</label>
+            <select class="form-control" id="selVessels">
+               <option value="">Select</option>
+               <option value="0">0</option>
+               <option value="1">1</option>
+               <option value="2">2</option>
+               <option value="3">3</option>
+            </select>
+         </div>
+         <div class="col-sm-4 form-group">
+            <label class="text-dark fw-bold">Thallium</label>
+            <select class="form-control" id="selThallium">
+               <option value="">Select</option>
+               <option value="1">Thallium uptake</option>
+               <option value="2">Normal Thallium uptake</option>
+               <option value="3">Abnormal Thallium uptake</option>
+               <option value="4">Semi-quantitative analysis</option>
+            </select>
+         </div>
+         
+
+         <div class="button text-center">
+            <button type="button" id="startPredicting" class="btn"
+               style="margin-top: 32px; background-color:#ed1c24; color: white;">Predict</button>
+         </div>
+
+
+      </div>
+   </div>
+
+   <div class="protect" id="gallery">
+      <div class="container">
+         <div class="row">
+            <div class="col-md-12">
+               <div class="titlepage text_align_center">
+                  <h2>Gallery</h2>
+               </div>
+            </div>
+         </div>
+      </div>
+
+      <div class="protect_bg">
+         <div class="container">
+            <div class="row mb-4">
+               <div class="col-md-4">
+                  <div class="protect_box text_align_center">
+                     <img src="/static/web/images/1.jpg" alt="Wear Mask" class="img-fluid"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px;">
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="protect_box text_align_center">
+                     <img src="/static/web/images/9.jpg" alt="Wash Your Hands" class="img-fluid"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px;">
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="protect_box text_align_center">
+                     <img src="/static/web/images/2.jpg" alt="Stay at Home" class="img-fluid"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px;">
+                  </div>
+               </div>
+            </div>
+
+            <div class="row mb-4">
+               <div class="col-md-4">
+                  <div class="protect_box text_align_center">
+                     <img src="/static/web/images/8.jpg" alt="Maintain Distance" class="img-fluid"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px;">
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="protect_box text_align_center">
+                     <img src="/static/web/images/4.jpg" alt="Use Sanitizer" class="img-fluid"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px;">
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="protect_box text_align_center">
+                     <img src="/static/web/images/7.jpg" alt="Avoid Crowds" class="img-fluid"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px;">
+                  </div>
+               </div>
+            </div>
+
+            <div class="row mb-4">
+               <div class="col-md-4">
+                  <div class="protect_box text_align_center">
+                     <img src="/static/web/images/5.jpg" alt="Get Vaccinated" class="img-fluid"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px;">
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="protect_box text_align_center">
+                     <img src="/static/web/images/3.jpg" alt="Stay Hydrated" class="img-fluid"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px;">
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="protect_box text_align_center">
+                     <img src="/static/web/images/6.jpg" alt="Practice Healthy Habits" class="img-fluid"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px;">
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+
+
+
+   <footer>
+      <div class="footer">
+         <div class="copyright">
+            <div class="container">
+               <div class="row">
+                  <div class="col-md-8 offset-md-2">
+                     <p>© 2025 All Rights Reserved.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <script src="/static/web/js/jquery.min.js"></script>
+   <script src="/static/web/js/bootstrap.bundle.min.js"></script>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.8.1/baguetteBox.min.js"></script>
+   <script src="/static/web/js/owl.carousel.min.js"></script>
+   <script src="/static/web/js/custom.js"></script>
+</body>
+
+</html>
+
+<script>
+   $("#messageBox1").hide();
+   $("#messageBox2").hide();
+   $("#messageBoxInfo").hide();
+   $("#startPredicting").click(function () {
+
+      if ($("#txtAge").val() === "") {
+         alert("Please Enter age");
+         $("#txtAge").focus();
+         return false;
+      }
+
+      if ($("#txtAge").val().trim() < 5 || $("#txtAge").val().trim() > 80) {
+         alert("Please Enter age between 5 to 80");
+         $("#txtAge").focus();
+         return false;
+      }
+
+      if ($("#selGender").val() === "") {
+         alert("Please Select gender");
+         $("#selGender").focus();
+         return false;
+      }
+
+      if ($("#selChestPainType").val() === "") {
+         alert("Please Select Chest Pain Type");
+         $("#selChestPainType").focus();
+         return false;
+      }
+
+      if ($("#txtBP").val() === "") {
+         alert("Please Enter BP");
+         $("#txtBP").focus();
+         return false;
+      }
+
+      if ($("#txtCholesterol").val() === "") {
+         alert("Please Enter Cholesterol");
+         $("#txtCholesterol").focus();
+         return false;
+      }
+
+      if ($("#selFBS").val() === "") {
+         alert("Please Select FBS");
+         $("#selFBS").focus();
+         return false;
+      }
+
+      if ($("#selECG").val() === "") {
+         alert("Please Select ECG");
+         $("#selECG").focus();
+         return false;
+      }
+
+      if ($("#txtHeartRate").val() === "") {
+         alert("Please Select Heart Rate");
+         $("#txtHeartRate").focus();
+         return false;
+      }
+
+      if ($("#selExercise").val() === "") {
+         alert("Please Select Exercise");
+         $("#selExercise").focus();
+         return false;
+      }
+
+      if ($("#selSTDepression").val() === "") {
+         alert("Please Select STDepression");
+         $("#selSTDepression").focus();
+         return false;
+      }
+
+      if ($("#selSlopeST").val() === "") {
+         alert("Please Select SlopeST");
+         $("#selSlopeST").focus();
+         return false;
+      }
+
+      if ($("#selVessels").val() === "") {
+         alert("Please Select Vessels");
+         $("#selVessels").focus();
+         return false;
+      }
+
+      if ($("#selThallium").val() === "") {
+         alert("Please Select Thallium");
+         $("#selThallium").focus();
+         return false;
+      }
+
+      $("#messageBox1").show();
+      $("#startPredicting").html('Predicting Result, Please Wait <div class="spinner-border text-warning" role="status"><span class= "visually-hidden" > Loading...</span ></div >');
+      startPredicting();
+   });
+
+   let query = "";
+
+   function startPredicting() {
+      let formData = new FormData();
+      formData.append("csrfmiddlewaretoken", $('input[name=csrfmiddlewaretoken]').val());
+
+      formData.append("txtAge", $("#txtAge").val());
+      formData.append("selGender", $("#selGender").val());
+      formData.append("selChestPainType", $("#selChestPainType").val());
+      formData.append("txtBP", $("#txtBP").val());
+      formData.append("txtCholesterol", $("#txtCholesterol").val());
+      formData.append("selFBS", $("#selFBS").val());
+      formData.append("selECG", $("#selECG").val());
+      formData.append("txtHeartRate", $("#txtHeartRate").val());
+      formData.append("selExercise", $("#selExercise").val());
+      formData.append("selSTDepression", $("#selSTDepression").val());
+      formData.append("selSlopeST", $("#selSlopeST").val());
+      formData.append("selVessels", $("#selVessels").val());
+      formData.append("selThallium", $("#selThallium").val());
+
+
+      $.ajax({
+         beforeSend: function () {
+         },
+         url: "/start_predict/",
+         type: "POST",
+         data: formData,
+         processData: false,
+         contentType: false,
+         success: function (res) {
+            localStorage.setItem('mortalityRate', parseInt(res[0].predicted_mortality_rate));
+            localStorage.setItem('classification', res[0].predicted_classification);
+            window.location = "/index1/";
+         },
+         error: function (res, error) {
+            console.error(error);
+         },
+
+      });
+   }
+</script>

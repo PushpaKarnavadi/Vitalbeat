@@ -1,0 +1,33 @@
+{
+  "1-30": {
+    "Regular Health Checkups": "Early detection and management of risk factors can lead to significant reductions in heart attack risk.",
+    "Healthy Diet": "Adopting a heart-healthy diet can lower cholesterol levels, reduce blood pressure, and decrease the risk of heart disease.",
+    "Physical Activity": "Regular exercise improves cardiovascular health, lowers blood pressure, and helps maintain a healthy weight.",
+    "Manage Stress": "Stress reduction techniques can improve overall well-being and lower the risk of heart disease.",
+    "Medication Adherence": "Taking prescribed medications for conditions like high blood pressure and high cholesterol can reduce heart attack risk significantly.",
+    "Stay Informed": "Being knowledgeable about heart health enables you to make informed lifestyle choices and seek appropriate medical care.",
+    "Consultancy": "Consulting with healthcare professionals for personalized risk assessment, guidance on lifestyle modifications, and medication management is essential for heart attack prevention."
+  },
+  "30-60": {
+    "Quit Smoking": "Stopping smoking can lead to a substantial decrease in the risk of heart attacks and other cardiovascular diseases.",
+    "Family History Awareness": "Knowing your family history allows for better risk assessment and preventive measures.",
+    "Know the Warning Signs": "Recognizing heart attack symptoms early and seeking prompt medical attention can improve outcomes.",
+    "Sleep and Stress Management": "Sufficient sleep and effective stress management contribute to overall heart health and reduce heart attack risk.",
+    "Consultancy": "Consulting with healthcare providers for smoking cessation programs, family history evaluation, and early symptom recognition is crucial for heart attack prevention."
+  },
+  "60-100": {
+    "Nutrition Education": "In-depth understanding of nutrition labels, portion control, and healthy cooking methods can further enhance the effectiveness of a heart-healthy diet.",
+    "Structured Exercise Program": "Working with a fitness professional to develop a structured exercise routine tailored to your needs and goals can optimize cardiovascular benefits.",
+    "Stress Reduction Techniques": "Incorporating a variety of stress-reduction techniques such as mindfulness meditation, progressive muscle relaxation, or cognitive-behavioral therapy can provide comprehensive stress management.",
+    "Sleep Hygiene": "Establishing good sleep hygiene practices, such as maintaining a consistent sleep schedule, creating a relaxing bedtime routine, and optimizing your sleep environment, can promote restful sleep and overall well-being.",
+    "Social Support Networks": "Building and maintaining strong social connections with friends, family, or support groups can contribute to emotional well-being and resilience to stress.",
+    "Mind-Body Practices": "Engaging in mind-body practices like yoga, tai chi, or qigong can integrate physical activity, stress reduction, and mindfulness for overall heart health.",
+    "Alternative Therapies": "Exploring complementary and alternative therapies such as acupuncture, massage therapy, or herbal supplements under the guidance of qualified healthcare providers can complement traditional medical approaches.",
+    "Regular Monitoring": "Continual monitoring of blood pressure, cholesterol levels, and other relevant health markers with the guidance of healthcare professionals ensures ongoing management and adjustment of preventive strategies.",
+    "Advanced Diagnostic Tests": "Utilizing advanced diagnostic tests such as coronary calcium scoring, carotid ultrasound, or genetic testing for cardiovascular risk markers can provide additional insights for personalized prevention strategies.",
+    "Interventional Procedures": "In cases of significant risk or existing cardiovascular conditions, interventions such as angioplasty, stenting, or bypass surgery may be necessary and can substantially reduce the risk of future heart attacks.",
+    "Medication Optimization": "Working closely with healthcare providers to optimize medication regimens, adjust dosages as needed, and stay updated on the latest pharmaceutical advancements ensures maximum therapeutic benefits for heart attack prevention.",
+    "Cardiac Rehabilitation Programs": "Participating in structured cardiac rehabilitation programs post-heart attack or for high-risk individuals can improve physical conditioning, provide education on heart-healthy behaviors, and support long-term adherence to preventive measures.",
+    "Consultancy": "Consulting with healthcare professionals for advanced diagnostic evaluations, interventional procedures, medication optimization, and cardiac rehabilitation programs is essential for comprehensive heart attack prevention and management."
+  }
+}

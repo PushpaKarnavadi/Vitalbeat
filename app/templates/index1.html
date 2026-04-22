@@ -1,0 +1,164 @@
+{% csrf_token %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="initial-scale=1, maximum-scale=1">
+    <title>Heart Disease Classification</title>
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link rel="stylesheet" href="/static/web/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/static/web/css/style.css">
+    <link rel="stylesheet" href="/static/web/css/responsive.css">
+    <link rel="icon" href="/static/web/images/fevicon.png" type="image/gif" />
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+    <link rel="stylesheet" href="/static/web/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css"
+        media="screen">
+    <link rel="stylesheet" href="https://rawgit.com/LeshikJanz/libraries/master/Bootstrap/baguetteBox.min.css">
+
+</head>
+
+<body class="main-layout">
+    <div class="loader_bg">
+        <div class="loader"><img src="/static/web/images/loading.gif" alt="#" /></div>
+    </div>
+    <header class="header-area">
+        <div class="container">
+            <div class="row d_flex">
+                <div class="col-sm-3 logo_sm">
+                    <div class="logo">
+                        <a href="/index/"></a>
+                    </div>
+                </div>
+                <div class="col-lg-10 offset-lg-1 col-md-12 col-sm-9">
+                    <div class="navbar-area">
+                        <nav class="site-navbar">
+                            <ul style="display: flex; justify-content: space-between; width: 100%;">
+                                <div style="display: flex;
+                              flex-grow: 1;
+                              font-weight: 800;
+                              font-size: x-large;">
+                                    <li>Heart Disease Classification</li>
+                                </div>
+                                <div style="display: flex;">
+                                    <li><a class="active" href="/index/">Home</a></li>
+                                    <li><a href="/index/#about">About</a></li>
+                                    <li><a href="/index/#gallery">Gallery</a></li>
+
+                                </div>
+                            </ul>
+                            <button class="nav-toggler">
+                                <span></span>
+                            </button>
+                        </nav>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+    <div class="full_bg">
+        <div class="section">
+            <div id="banner1" class="carousel slide slider_main">
+                <ol class="carousel-indicators ">
+                    <li data-target="#banner1" data-slide-to="0" class="indicator-li-1">01</li>
+                </ol>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="carousel-caption cuplle">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <div class="photog">
+                                            <h2 style="color: white;" id="messageBox1"></h2>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="about" id="about">
+        <div class="container_width">
+            <div class="row d_flex">
+                <div class="col-md-12">
+                    <div class="titlepage text_align_left" style="text-align: justify;">
+                        <h2>Result</h2>
+                        <p id="messageBoxInfo"></p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <div class="copyright">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-8 offset-md-2">
+                            <p>© 2025 All Rights Reserved.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="/static/web/js/jquery.min.js"></script>
+    <script src="/static/web/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.8.1/baguetteBox.min.js"></script>
+    <script src="/static/web/js/owl.carousel.min.js"></script>
+    <script src="/static/web/js/custom.js"></script>
+</body>
+
+</html>
+
+<script>
+
+    function getData() {
+        const mortalityRate1 = localStorage.getItem('mortalityRate');
+        const classification = localStorage.getItem('classification');
+        $("#messageBox1").text("");
+        $("#messageBox1").append("Mortality Rate is : " + parseInt(mortalityRate1) + " %");
+        $("#messageBox1").append("<br>");
+        $("#messageBox1").append("Classification is : " + classification);
+
+        // Load JSON file using jQuery
+        $.getJSON("/static/json/info.json", function (data) {
+            const mortalityRate = mortalityRate1;
+            let matchedCategory = null;
+            $.each(data, function (category, suggestions) {
+                const range = category.split('-').map(Number);
+                if (mortalityRate >= range[0] && mortalityRate < range[1]) {
+                    matchedCategory = category;
+                    return false;
+                }
+            });
+
+            let message = "";
+            if (matchedCategory !== null) {
+                message += "<strong>Suggestions:</strong><br>";
+                $.each(data[matchedCategory], function (key, value) {
+                    message += "<strong>- " + key + ":</strong> " + value + "<br>";
+                });
+            } else {
+                message = "No match found for the given value.";
+            }
+
+            $("#messageBoxInfo").html(message);
+        });
+
+    }
+
+    getData();
+</script>
